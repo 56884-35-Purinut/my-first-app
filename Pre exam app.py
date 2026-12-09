@@ -1,4 +1,3 @@
-
 import streamlit as st
 from pathlib import Path
 from pypdf import PdfReader
@@ -8,7 +7,6 @@ st.set_page_config(
     page_title="คลังสรุปบทเรียน",
     page_icon="📚",
     layout="wide"
-)
 
 # CSS ตกแต่งเว็บไซต์
 st.markdown("""
